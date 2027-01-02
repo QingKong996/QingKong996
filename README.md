@@ -25,7 +25,17 @@
   <img src="https://skillicons.dev/icons?i=rust,ts,python,go,cpp,react,nextjs,tailwind,postgres,sqlite&amp;theme=dark" width="460" alt="Rust, TypeScript, Python, Go, C++, React, Next.js, Tailwind CSS, PostgreSQL, SQLite">
 </p>
 
-## <img src="./assets/terminal.gif" width="26" alt=""> [Jarvix](https://github.com/QingKong996/jarvix)
+## [Jarvix](https://github.com/QingKong996/jarvix)
 
 我在用 Rust 做一个现实版的 JARVIS。它随时待命，可以通过桌面应用、终端或 TypeScript SDK 调用。<br>
 I’m building my own JARVIS in Rust. It’s always on, with a desktop app, a CLI and a TypeScript SDK.
+
+## [HeuriMC](https://github.com/QingKong996/HeuriMC)
+
+我用 Java 写了一个 Minecraft 生存模拟器。启发式智能体以第一人称视角探索随机生成的世界，我可以在本地加速模拟，比较不同策略的生存率。<br>
+I built a Minecraft survival simulator in Java. Heuristic agents explore randomly generated worlds in first person, and I can speed up local runs to compare survival rates across strategies.
+
+## [DOCO](https://github.com/QingKong996/doco-vision)
+
+我用传统计算机视觉和统计方法做了一个不依赖神经网络的目标检测器。DOCO 在 PASCAL VOC 2007 测试集上达到了 **55.56% mAP@50**。<br>
+I built an object detector using classical computer vision and statistics, without neural networks. DOCO achieved **55.56% mAP@50** on the PASCAL VOC 2007 test set.
